@@ -6,7 +6,14 @@ morning at 06:00 India time.
 ## Latest
 
 <!-- latest:start -->
-No digest yet.
+[2026-12-18](digests/2026/2026-12-18.md): 11 new papers.
+
+- [A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography](https://arxiv.org/abs/2612.28392)
+- [Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering](https://arxiv.org/abs/2612.25684)
+- [DiffCoSAR: Forward-Consistent Multi-Bounce Discrete Adjoints for Wideband Coherent SAR Electromagnetic Parameter Inversion](https://arxiv.org/abs/2612.25679)
+- [Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery](https://arxiv.org/abs/2612.24563)
+- [InFORM: InSAR Foundation Model for Observation and Risk Monitoring](https://arxiv.org/abs/2612.24040)
+- and 6 more in the digest
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
