@@ -1,7 +1,7 @@
 # SAR paper radar
 
 New arXiv papers on synthetic aperture radar (SAR) and InSAR, one list a day. A GitHub Actions job writes it every
-morning at 06:00 India time.
+morning at 08:00 India time.
 
 ## Latest
 
@@ -46,7 +46,7 @@ python3 radar.py --selftest   # no network: a saved arXiv response, a made-up da
 
 ## How it runs
 
-`.github/workflows/daily.yml` runs at 00:30 UTC, again at 12:30 UTC in case the morning run failed, and on demand.
+`.github/workflows/daily.yml` runs at 02:30 UTC, again at 12:30 UTC in case the morning run failed, and on demand.
 It runs the self-test, then the script, and commits only when a file changed. Its token has one permission,
 `contents: write`.
 

@@ -1,12 +1,12 @@
 name: Daily digest
 
-# Every day at 06:00 India time (00:30 UTC), again at 18:00 (12:30 UTC), and by hand from the Actions tab. The job
-# writes the day's file under digests/ and the README's Latest section, then commits them to main. A run that finds
-# nothing new since an earlier run the same day changes no file and makes no commit; the evening run is there for a
-# morning run that failed or was never started.
+# Every day at 08:00 India time (02:30 UTC), after arXiv's 20:00 US Eastern announcement, again at 18:00 (12:30 UTC),
+# and by hand from the Actions tab. The job writes the day's file under digests/ and the README's Latest section,
+# then commits them to main. A run that finds nothing new since an earlier run the same day changes no file and makes
+# no commit; the evening run is there for a morning run that failed or was never started.
 on:
   schedule:
-    - cron: '30 0 * * *'
+    - cron: '30 2 * * *'
     - cron: '30 12 * * *'
   workflow_dispatch:
 
