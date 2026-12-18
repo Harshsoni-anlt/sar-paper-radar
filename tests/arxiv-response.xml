@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- A made-up response in the shape arXiv's API returns (Atom, newest submission first), for radar.py's self-test.
+     The papers, people and places do not exist. "QZVdecoy" is a decoy word for the self-test. -->
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/selftest</id>
+  <title>arXiv Query: selftest</title>
+  <updated>2026-12-18T00:30:00Z</updated>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>1500</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00004v1</id>
+    <title>Coherence-aware phase unwrapping
+      for Sentinel-1 InSAR time series</title>
+    <updated>2026-12-17T10:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.00004v1" rel="alternate" type="text/html"/>
+    <summary>Phase unwrapping fails where coherence drops, e.g. over vegetation and water. We weight each arc by its
+      estimated coherence. Tests on a synthetic stack show fewer unwrapping errors.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-17T10:00:00Z</published>
+    <arxiv:primary_category term="eess.IV"/>
+    <author>
+      <name>A. Rao</name>
+      <arxiv:affiliation>Example University</arxiv:affiliation>
+    </author>
+    <author>
+      <name>B. Ortiz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00003v2</id>
+    <title>Speckle statistics of C-band SAR over farmland</title>
+    <updated>2026-12-17T08:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.00003v2" rel="alternate" type="text/html"/>
+    <summary>We fit a K-distribution to farmland scenes! The fit holds for most textures.</summary>
+    <category term="physics.geo-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-16T09:00:00Z</published>
+    <arxiv:comment>12 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="physics.geo-ph"/>
+    <author>
+      <name>C. Okafor</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00002v1</id>
+    <title>Building footprints from SAR amplitude images</title>
+    <updated>2026-12-16T07:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.00002v1" rel="alternate" type="text/html"/>
+    <summary>We segment building footprints in SAR amplitude images. Results hold across three cities.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-16T07:00:00Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>D. Mensah</name>
+      <arxiv:affiliation>QZVdecoy Institute</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00001v1</id>
+    <title>Already in an earlier digest</title>
+    <updated>2026-12-15T07:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2612.00001v1" rel="alternate" type="text/html"/>
+    <summary>An InSAR paper listed the day before.</summary>
+    <category term="eess.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-15T07:00:00Z</published>
+    <arxiv:primary_category term="eess.SP"/>
+    <author>
+      <name>E. Silva</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00009v1</id>
+    <title>Older than the window</title>
+    <updated>2026-11-20T07:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.00009v1" rel="alternate" type="text/html"/>
+    <summary>A SAR paper from November.</summary>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-20T07:00:00Z</published>
+    <arxiv:primary_category term="eess.IV"/>
+    <author>
+      <name>F. Moreau</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,47 @@
+name: Daily digest
+
+# Every day at 06:00 India time (00:30 UTC), again at 18:00 (12:30 UTC), and by hand from the Actions tab. The job
+# writes the day's file under digests/ and the README's Latest section, then commits them to main. A run that finds
+# nothing new since an earlier run the same day changes no file and makes no commit; the evening run is there for a
+# morning run that failed or was never started.
+on:
+  schedule:
+    - cron: '30 0 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Self-test
+        run: python3 -I -B -W error radar.py --selftest
+
+      - name: Write the day's digest
+        id: radar
+        run: python3 -I -B radar.py
+
+      - name: Commit and push
+        env:
+          MESSAGE: ${{ steps.radar.outputs.message }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No file changed, so there is nothing to commit."
+            exit 0
+          fi
+          git config user.name "Harshsoni-anlt"
+          git config user.email "83763389+Harshsoni-anlt@users.noreply.github.com"
+          git add digests README.md
+          git commit -m "$MESSAGE"
+          git pull --rebase origin main
+          git push origin HEAD:main
