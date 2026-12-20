@@ -6,7 +6,7 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-19](digests/2026/2026-12-19.md): no new papers matched.
+[2026-12-20](digests/2026/2026-12-20.md): no new papers matched.
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
