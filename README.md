@@ -6,9 +6,7 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-21](digests/2026/2026-12-21.md): 1 new paper.
-
-- [ODADi: Online Detection and Attribution of Forest Disturbances](https://arxiv.org/abs/2612.29827)
+[2026-12-22](digests/2026/2026-12-22.md): no new papers matched.
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
