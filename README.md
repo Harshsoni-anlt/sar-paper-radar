@@ -6,12 +6,7 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-22](digests/2026/2026-12-22.md): 4 new papers.
-
-- [Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation](https://arxiv.org/abs/2612.35312)
-- [Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?](https://arxiv.org/abs/2612.35309)
-- [Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification](https://arxiv.org/abs/2612.35165)
-- [Sensor Pixels, Not Input Pixels: Planning Flight Altitudes for Thermal Person Detection from UAVs in Search and Rescue](https://arxiv.org/abs/2612.32479)
+[2026-12-23](digests/2026/2026-12-23.md): no new papers matched.
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
