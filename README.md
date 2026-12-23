@@ -6,10 +6,7 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-23](digests/2026/2026-12-23.md): 2 new papers.
-
-- [SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series](https://arxiv.org/abs/2612.37275)
-- [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568)
+[2026-12-24](digests/2026/2026-12-24.md): no new papers matched.
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
