@@ -6,7 +6,13 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-25](digests/2026/2026-12-25.md): no new papers matched.
+[2026-12-25](digests/2026/2026-12-25.md): 5 new papers.
+
+- [SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation](https://arxiv.org/abs/2612.41081)
+- [Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery](https://arxiv.org/abs/2612.41051)
+- [Repeat-pass interferometry for geosynchronous SAR: InSAR capability assessment of the LuTan-4 mission](https://arxiv.org/abs/2612.40593)
+- [An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module](https://arxiv.org/abs/2612.40572)
+- [REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era](https://arxiv.org/abs/2612.40364)
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
