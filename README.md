@@ -6,9 +6,7 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-29](digests/2026/2026-12-29.md): 1 new paper.
-
-- [Radar illumination direction predicts relief inversion in Sentinel-1 height estimates across map grids](https://arxiv.org/abs/2612.43896)
+[2026-12-30](digests/2026/2026-12-30.md): no new papers matched.
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
