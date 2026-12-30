@@ -6,7 +6,9 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-30](digests/2026/2026-12-30.md): no new papers matched.
+[2026-12-30](digests/2026/2026-12-30.md): 1 new paper.
+
+- [MedRule: Rethinking rule-based medical image analysis in the era of large language models](https://arxiv.org/abs/2612.45907)
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
