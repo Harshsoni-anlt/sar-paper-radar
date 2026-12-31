@@ -6,7 +6,10 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2026-12-31](digests/2026/2026-12-31.md): no new papers matched.
+[2026-12-31](digests/2026/2026-12-31.md): 2 new papers.
+
+- [Graph-Based Pair Selection for SBAS InSAR Time Series](https://arxiv.org/abs/2612.47573)
+- [From Phase Gradients to Creeping Landslides: Regional Screening via Gradient Integration and Synthetic Training Data](https://arxiv.org/abs/2612.47392)
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
