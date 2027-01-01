@@ -6,7 +6,9 @@ morning at 08:00 India time.
 ## Latest
 
 <!-- latest:start -->
-[2027-01-01](digests/2027/2027-01-01.md): no new papers matched.
+[2027-01-01](digests/2027/2027-01-01.md): 1 new paper.
+
+- [Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery](https://arxiv.org/abs/2612.50882)
 <!-- latest:end -->
 
 Every day's list is in [digests/](digests/), one Markdown file per day.
